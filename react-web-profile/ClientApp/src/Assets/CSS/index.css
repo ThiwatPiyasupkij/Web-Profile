@@ -286,19 +286,29 @@
 }
 
 .background-cover-experience-section {
-    background: rgba(1,1,1, 0.6);
+    background: rgba(1,1,1, 0.7);
     min-height: 100vh;
     height: 100%;
 }
 
 .text-header-subject-experience-section {
+    color: mediumpurple;
+    font-weight: bold;
+    padding: 0px 100px 0px 100px;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-shadow: 0 0 10px black;
+}
+
+.text-header-subject-experience-section2 {
     color: lightseagreen;
     font-weight: bold;
     padding: 0px 100px 0px 100px;
     font-size: 1.5rem;
     text-transform: uppercase;
     font-weight: bold;
-    text-shadow: 0 0 30px black;
+    text-shadow: 0 0 10px black;
 }
 
 .text-header-sub-subject-experience-section {

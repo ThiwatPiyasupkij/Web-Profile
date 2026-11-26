@@ -40,6 +40,8 @@ class Skills_Section extends React.Component {
                 { name: t('page.skills-section.text-skill-title14'), desc: t('page.skills-section.text-skill-desc14'), imageHeight: '100px', imagePath: require('../../Assets/Images/wordpress-logo.png') },
                 { name: t('page.skills-section.text-skill-title15'), desc: t('page.skills-section.text-skill-desc15'), imageHeight: '70px', imagePath: require('../../Assets/Images/photoshop_logo.png') },
                 { name: t('page.skills-section.text-skill-title16'), desc: t('page.skills-section.text-skill-desc16'), imageHeight: '100px', imagePath: require('../../Assets/Images/vegas_pro_logo.png') },
+                { name: t('page.skills-section.text-skill-title17'), desc: t('page.skills-section.text-skill-desc17'), imageHeight: '100px', imagePath: require('../../Assets/Images/chatgpt_logo.png') },
+                { name: t('page.skills-section.text-skill-title18'), desc: t('page.skills-section.text-skill-desc18'), imageHeight: '100px', imagePath: require('../../Assets/Images/claude_logo.png') },
             ]
         });
     }

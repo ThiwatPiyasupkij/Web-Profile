@@ -23,170 +23,181 @@
       "text-btn-close": "Close"
     },
     "portfolio-dialog": {
-      "project1": {
-        "text-project1-title": "KMA Marketplace",
-        "text-project1-subject": "KMA Marketplace เป็นหนึ่งในผลิตภัณฑ์ของทางธนาคารกรุงศรีที่ให้บริการสำหรับช้อปปิ้งผ่านร้านค้าออนไลน์ต่างๆ ที่ร่วมบริการกับทางธนาคารบน App KMA ซึ่งการทำงานจะเป็นในรูปแบบ Web Appliaction แสดงผลบน Web View ของ App โดยทางผมได้เป็นผู้ออกแบบโครงสร้าง Project และการพัฒนาเริ่มต้นในเฟสแรกด้วย React.js Library ซึ่งพัฒนาระบบให้กับร้านค้า 4 แห่ง คือ บริการจองตั๋วหนังของ Major Cineplex, บริการจองแพ็คเกจทัวร์ HIS, บริการสั่งอาหารของร้าน McDonald's และ The Pizza Company",
-        "text-project1-client": "Krungsri Bank",
-        "text-project1-date": "September 2019",
-        "text-project1-service": "Web Application (React.js)"
-      },
-      "project2": {
-        "text-project2-title": "Krungsri Auto SmartQ",
-        "text-project2-subject": "Krungsri Auto SmartQ เป็นระบบจัดการคิวของทางธนาคารกรุงศรี ซึ่งสร้างขึ้นไว้เพื่ออำนวยความสะดวกให้ทางพนักงานของทางธนาคารได้ใช้งานและยกระดับความรวดเร็วในการให้บริการสินเชื่อรถยนต์แก่ลูกค้าที่เข้ามาใช้บริการในแต่ละสาขาของทางธนาคารเอง ตัวระบบมีการทำงานร่วมกันหลายส่วนไม่ว่าจะเป็นเครื่อง Kiosk, Website หรือ Service ซึ่งทางผมได้รับหน้าที่รับผิดชอบส่วน Web Appliaction จัดการคิวที่ชื่อ Softkeypad ซึ่งสามารถเรียก หยุด ยกเลิกคิว, แสดงผลข้อมูลลูกค้า, ทำการจองคิวล่วงหน้าได้ เพื่อให้พนักงานใช้งานบน Browser ที่เครื่องคอมพิวเตอร์สาขา โดยทางผมได้เป็นผู้ออกแบบโครงสร้าง Project และการพัฒนาจนแล้วเสร็จด้วย React.js Library",
-        "text-project2-client": "Krungsri Bank",
-        "text-project2-date": "January 2021, November 2023",
-        "text-project2-service": "Web Application (React.js), Service (Asp.net C#)"
-      },
-      "project3": {
-        "text-project3-title": "Ekyc App",
-        "text-project3-subject": "Ekyc App เป็นระบบยืนยันและตรวจสอบความถูกต้องของข้อมูลและตัวตนของลูกค้าในรูปแบบอิเล็กทรอนิกส์ซึ่งเป็นบริการที่ทางบริษัท CODE-D 789 พัฒนาขึ้น เพื่อหวังให้เป็นผลิตภัณฑ์ที่ช่วยแก้ปัญหาให้กับทางคู่ค้าอย่างธนาคาร โดยมีรูปแบบการยืนยันตัวตนด้วยการตรวจสอบข้อมูลบนหน้าบัตรปชช, การยืนยันด้วย OTP และการทำ Face Recognition ตัวระบบมีการทำงานร่วมกันหลายส่วนไม่ว่าจะเป็น Website หรือ Service ซึ่งทางผมได้รับหน้าที่รับผิดชอบส่วน Web Appliaction โดยได้เป็นผู้ออกแบบโครงสร้าง Project และการพัฒนาจนแล้วเสร็จด้วย React.js Library",
-        "text-project3-client": "CODE-D 789",
-        "text-project3-date": "October 2021",
-        "text-project3-service": "Web Application (React.js)"
-      },
-      "project4": {
-        "text-project4-title": "Seanheng Chatbot",
-        "text-project4-subject": "Seanheng Chatbot เป็นระบบจัดการร้านค้าสำหรับผู้ค้าขายออนไลน์ซึ่งเป็นบริการที่ทางบริษัท CODE-D 789 พัฒนาขึ้น เพื่อหวังให้เป็นผลิตภัณฑ์ที่ช่วยอำนวยความสะดวกและแก้ปัญไขหาการดูแลลูกค้าให้กับทางพ่อค้า แม่ค้าออนไลน์ โดยเป็นระบบหลังบ้านที่ช่วยในการจัดการสินค้า, จัดการออเดอร์, ระบบ Livechat ที่มี Chatbot ช่วยอำนวนความสะดวก, การออกเอกสารใบเสร็จ ใบปะหน้าจัดส่ง เอกสารอื่นๆ ในรูปแบบ PDF เป็นต้น ทางผมได้รับหน้าที่รับผิดชอบส่วน Web Appliaction โดยได้เป็นผู้ออกแบบโครงสร้าง Project และมีส่วนในการพัฒนาระบบหลักๆ ของทางเว็บที่กล่าวมาข้างต้นจนแล้วเสร็จอีกด้วย React.js Library",
-        "text-project4-client": "CODE-D 789",
-        "text-project4-date": "April 2021",
-        "text-project4-service": "Web Application (React.js)"
-      },
-      "project5": {
-        "text-project5-title": "Thai Smart Card Reader Library",
-        "text-project5-subject": "Thai Smart Card Reader Library เป็นโมดูลที่พัฒนาขึ้นสำหรับติดต่อสื่อสารกับบัตรประชาชนไทยแบบ Smart Card ผ่านเครื่องอ่านบัตร ด้วยการส่งคำสั่ง APDU (Application Protocol Data Unit) เข้าไปติดต่อกับ CCID (Chip/ Smart Card Interface Devices) ที่ตัวบัตรแล้วให้ส่งข้อมูลกลับมา ทางผมได้รับหน้าที่รับผิดชอบ research ข้อมูลและพัฒนาตัว class สำหรับบริการฟังค์ชั่นเรียกรับ-ส่งข้อมูลขึ้นมาในรูปแบบ Library ให้ Project อื่นๆ เรียกใช้ ด้วยภาษา Java",
-        "text-project5-client": "CODE-D 789",
-        "text-project5-date": "November 2018",
-        "text-project5-service": "Class Library (Java)"
-      },
-      "project6": {
-        "text-project6-title": "SCB Smart Teller",
-        "text-project6-subject": "SCB Smart Teller เป็นระบบการทำธุรกรรมทางการเงินขนาดใหญ่ของธนาคารไทยพาณิชย์ ซึ่งสร้างขึ้นไว้เพื่ออำนวยความสะดวกให้ทางพนักงานของทางธนาคารได้ใช้งานและยกระดับความรวดเร็วในการให้บริการแก่ลูกค้าที่เข้ามาใช้บริการ ซึ่งทางผมก็ได้เป็นส่วนหนึ่งของ Project นี้ในส่วนทีมที่ชื่อว่า STEL Existing ซึ่งมีหน้าที่รับผิดชอบในการ support และช่วยแก้ไขปัญหาให้ทีม Dev ของบริษัทที่ติดปัญหาต่างๆ ในการพัฒนา Project นี้ รวมถึงมีส่วนร่วมในการพัฒนาระบบตาม Requirment ของทางธนาคารด้วย อาทิ การพัฒนาโมดูลกลางระบบ Transfer (WPF) สำหรับให้ส่วนอื่นๆ เรียกใช้งานหรือ การพัฒนา Service ที่เกี่ยวข้องกับระบบ Deposit, Withdraw และ Transfer เป็นต้น",
-        "text-project6-client": "Siam Commercial Bank",
-        "text-project6-date": "June 2022",
-        "text-project6-service": "Team Support, WPF, Service (Java Springboot)"
-      },
-      "project7": {
-        "text-project7-title": "Kbol Backend FX Special Rate (SWIFT)",
-        "text-project7-subject": "Kbol Backend FX Special Rate (SWIFT) เป็นระบบหลังบ้านสำหรับจัดการธุรกรรมของทางธนาคารกรุงศรี ซึ่งสร้างขึ้นไว้เพื่ออำนวยความสะดวกให้ทางทีมงานธนาคารได้ใช้ในการให้บริการลูกค้าภาคธุรกิจ ซึ่งทางผมได้รับหน้าที่รับผิดชอบพัฒนาระบบตาม Requirment ของทางธนาคารฝั่ง Web Backend ด้วยภาษา Asp.net ในโมดูลค่าเงินและอัตราแลกเปลี่ยนระหว่างประเทศทั้งระบบจัดการคำสั่งซื้อขาย การแสดงผลตาราง และการออก Report สรุป",
-        "text-project7-client": "Krungsri Bank",
-        "text-project7-date": "April 2020",
-        "text-project7-service": "Web Backend (Asp.net C#)"
-      },
-      "project8": {
-        "text-project8-title": "Giving Forward Api Adapter Library",
-        "text-project8-subject": "Giving Forward Api Adapter Library เป็นโมดูลที่พัฒนาขึ้นสำหรับติดต่อกับระบบ Core Bank ของทางบริษัท CODE-D 789 โดยมีการใช้งานใน  Giving Forward ซึ่งเป็น E-Commerce App ทางผมได้รับหน้าที่รับผิดชอบพัฒนาตัว class สำหรับให้บริการฟังค์ชั่นเรียกรับ-ส่งข้อมูลขึ้นมาในรูปแบบ Library ให้ Project อื่นๆ เรียกใช้ ด้วยภาษา C#",
-        "text-project8-client": "CODE-D 789",
-        "text-project8-date": "February 2019",
-        "text-project8-service": "Class Library (Asp.net C#)"
-      },
-      "project9": {
-        "text-project9-title": "Skill Development Workshop",
-        "text-project9-subject": "Skill Development Workshop เป็นหลักสูตรพัฒนาทักษะบุคลากรที่ทางบริษัท CODE-D 789 จัดทำขึ้นเพื่อส่งเสริมให้พนักงานได้เรียนรู้และนำไปใช้ในการพัฒนา Project ต่างๆ ทางผมได้รับหน้าที่รับผิดชอบออกแบบและพัฒนาหลักสูตรการสอนในส่วนการพัฒนา Web Application เบื้องต้นด้วย React.js และการพัฒนา Desktop App ด้วย WPF เบื้องต้น ซึ่งมีทั้งจัดทำสอนในรูปแบบ Workshop และการสอนออนไลน์",
-        "text-project9-client": "CODE-D 789",
-        "text-project9-date": "July 2020, March 2022",
-        "text-project9-service": "React.js Workshop, WPF Workshop"
-      },
+        "project1": {
+            "text-project1-title": "KMA Marketplace",
+            "text-project1-subject": "KMA Marketplace เป็นแพลตฟอร์มซื้อสินค้าและบริการออนไลน์ของธนาคารกรุงศรีอยุธยา ซึ่งช่วยให้ลูกค้าสามารถซื้อสินค้าและบริการจากร้านค้าพันธมิตรผ่านแอปพลิเคชัน KMA โดยระบบทำงานในรูปแบบ Web Application ที่แสดงผลผ่าน WebView ภายในแอปพลิเคชัน โดยทางผมมีส่วนร่วมในการออกแบบโครงสร้างโปรเจกต์และพัฒนาระบบในระยะแรกด้วย React.js โดยระบบรองรับร้านค้าพันธมิตร 4 ราย ได้แก่ Major Cineplex สำหรับจองตั๋วภาพยนตร์, HIS สำหรับจองแพ็กเกจทัวร์, McDonald's และ The Pizza Company สำหรับสั่งอาหาร",
+            "text-project1-client": "Krungsri Bank",
+            "text-project1-date": "September 2019",
+            "text-project1-service": "Web Application (React.js)"
+        },
+        "project2": {
+            "text-project2-title": "Krungsri Auto SmartQ",
+            "text-project2-subject": "Krungsri Auto SmartQ เป็นระบบบริหารจัดการคิวที่พัฒนาขึ้นเพื่อเพิ่มประสิทธิภาพการทำงานของพนักงานและเพิ่มความรวดเร็วในการให้บริการสินเชื่อรถยนต์ของธนาคารกรุงศรีอยุธยา โดยระบบประกอบด้วยเครื่อง Kiosk, Web Application และ Backend Services ซึ่งทางผมรับผิดชอบการออกแบบและพัฒนา Web Application ในส่วน Softkeypad ด้วย React.js ซึ่งช่วยให้พนักงานสามารถเรียกคิว พักคิว ยกเลิกคิว ตรวจสอบข้อมูลลูกค้า และจัดการการจองคิวล่วงหน้าผ่านเว็บเบราว์เซอร์ได้โดยตรง",
+            "text-project2-client": "Krungsri Bank",
+            "text-project2-date": "January 2021, November 2023",
+            "text-project2-service": "Web Application (React.js), Service (Asp.net C#)"
+        },
+        "project3": {
+            "text-project3-title": "Ekyc App",
+            "text-project3-subject": "eKYC App เป็นระบบยืนยันและตรวจสอบตัวตนทางอิเล็กทรอนิกส์ที่พัฒนาโดยบริษัท CODE-D 789 เพื่อสนับสนุนกระบวนการยืนยันตัวตนแบบดิจิทัล โดยเฉพาะสำหรับพันธมิตรทางธุรกิจในภาคธนาคาร ระบบตรวจสอบตัวตนของลูกค้าผ่านข้อมูลบัตรประชาชน การยืนยันด้วยรหัส OTP และเทคโนโลยีจดจำใบหน้า โดยทางผมรับผิดชอบการออกแบบโครงสร้างโปรเจกต์และพัฒนา Web Application ด้วย React.js",
+            "text-project3-client": "CODE-D 789",
+            "text-project3-date": "October 2021",
+            "text-project3-service": "Web Application (React.js)"
+        },
+        "project4": {
+            "text-project4-title": "Seanheng Chatbot",
+            "text-project4-subject": "Seanheng Chatbot เป็นแพลตฟอร์มบริหารจัดการธุรกิจที่พัฒนาโดยบริษัท CODE-D 789 เพื่อช่วยให้ผู้ประกอบการร้านค้าออนไลน์สามารถบริหารจัดการธุรกิจและดูแลลูกค้าได้อย่างมีประสิทธิภาพ ระบบรองรับการจัดการสินค้า การจัดการคำสั่งซื้อ ระบบ Live Chat ที่ทำงานร่วมกับ Chatbot รวมถึงการสร้างเอกสาร PDF อัตโนมัติ เช่น ใบเสร็จรับเงิน ใบปะหน้าพัสดุ และเอกสารทางธุรกิจอื่นๆ โดยทางผมรับผิดชอบการออกแบบโครงสร้าง Web Application และพัฒนาฟังก์ชันหลักของระบบด้วย React.js",
+            "text-project4-client": "CODE-D 789",
+            "text-project4-date": "April 2021",
+            "text-project4-service": "Web Application (React.js)"
+        },
+        "project5": {
+            "text-project5-title": "Thai Smart Card Reader Library",
+            "text-project5-subject": "Thai Smart Card Reader Library เป็นไลบรารีสำหรับสื่อสารกับบัตรประชาชนไทยผ่านเครื่องอ่าน Smart Card โดยใช้คำสั่ง Application Protocol Data Unit (APDU) ซึ่งทางผมรับผิดชอบการศึกษาค้นคว้าเกี่ยวกับโปรโตคอลการสื่อสารกับ Smart Card และพัฒนา Class Library ด้วยภาษา Java เพื่อรองรับการส่งคำสั่ง รับข้อมูลตอบกลับ และอ่านข้อมูลจากบัตร โดยออกแบบให้สามารถนำไปใช้งานร่วมกับโปรเจกต์อื่นได้",
+            "text-project5-client": "CODE-D 789",
+            "text-project5-date": "November 2018",
+            "text-project5-service": "Class Library (Java)"
+        },
+        "project6": {
+            "text-project6-title": "SCB Smart Teller",
+            "text-project6-subject": "SCB SmartTeller เป็นระบบธุรกรรมทางการเงินขนาดใหญ่สำหรับสาขาของธนาคารไทยพาณิชย์ (SCB) ที่พัฒนาขึ้นเพื่อเพิ่มประสิทธิภาพการดำเนินธุรกรรมทางการเงิน การทำงานของพนักงาน และยกระดับการให้บริการลูกค้าภายในสาขา ซึ่งทางผมเป็นส่วนหนึ่งของทีมพัฒนา STEL Existing โดยรับผิดชอบการพัฒนาและปรับปรุงฟังก์ชันของระบบ วิเคราะห์และแก้ไขข้อผิดพลาด แก้ไขประเด็นด้านความปลอดภัย และสนับสนุนการส่งมอบระบบในหลาย MVP ผลงานสำคัญประกอบด้วยการพัฒนาฟังก์ชัน Remote Screen Authorization ที่รองรับธุรกรรมมากกว่า 350 ประเภท การพัฒนาระบบอนุมัติธุรกรรมแบบรวมศูนย์แบบ Real-time ใน Stel Lite การปรับปรุงฟังก์ชันหลักของระบบธนาคาร และสนับสนุนการพัฒนา Service สำหรับธุรกรรมฝากเงิน ถอนเงิน และโอนเงิน เทคโนโลยีหลักที่ใช้ในโปรเจกต์ ได้แก่ C#, .NET Framework, WPF และ Java Spring Boot",
+            "text-project6-client": "Siam Commercial Bank",
+            "text-project6-date": "June 2022",
+            "text-project6-service": "Desktop Application (C#, .NET Framework, WPF), Backend Services (Java, Spring Boot)"
+        },
+        "project7": {
+            "text-project7-title": "Kbol Backend FX Special Rate (SWIFT)",
+            "text-project7-subject": "KBOL Backend FX Special Rate (SWIFT) เป็นระบบ Web Backend สำหรับบริหารจัดการธุรกรรมแลกเปลี่ยนเงินตราต่างประเทศ และเพิ่มประสิทธิภาพการให้บริการลูกค้ากลุ่มธุรกิจของธนาคาร โดยผมรับผิดชอบการพัฒนาและปรับปรุงระบบ Web Backend ด้วย ASP.NET และ C# ตามความต้องการทางธุรกิจของธนาคาร โดยฟังก์ชันหลักประกอบด้วยการจัดการอัตราแลกเปลี่ยนเงินตราต่างประเทศ การจัดการคำสั่งซื้อและขายสกุลเงิน การแสดงข้อมูลธุรกรรม และการสร้างรายงานสรุป",
+            "text-project7-client": "Krungsri Bank",
+            "text-project7-date": "April 2020",
+            "text-project7-service": "Web Backend (Asp.net C#)"
+        },
+        "project8": {
+            "text-project8-title": "Giving Forward Api Adapter Library",
+            "text-project8-subject": "Giving Forward API Adapter Library เป็นโมดูลสำหรับเชื่อมต่อระบบที่พัฒนาโดยบริษัท CODE-D 789 เพื่อรองรับการสื่อสารระหว่างแอปพลิเคชัน Giving Forward E-Commerce และระบบ Core Banking โดยทางผมรับผิดชอบการพัฒนา Class Library ด้วยภาษา C# เพื่อรองรับการส่ง Request การรับ Response และการแลกเปลี่ยนข้อมูลระหว่างระบบ โดยออกแบบให้สามารถนำกลับมาใช้งานและเชื่อมต่อกับโปรเจกต์อื่นได้",
+            "text-project8-client": "CODE-D 789",
+            "text-project8-date": "February 2019",
+            "text-project8-service": "Class Library (Asp.net C#)"
+        },
+        "project9": {
+            "text-project9-title": "Skill Development Workshop",
+            "text-project9-subject": "Skill Development Workshop เป็นโครงการฝึกอบรมภายในบริษัท CODE-D 789 ที่จัดขึ้นเพื่อพัฒนาทักษะทางเทคนิคของบุคลากร และส่งเสริมการนำความรู้ด้านการพัฒนาซอฟต์แวร์ไปประยุกต์ใช้กับโปรเจกต์ต่างๆ โดยทางผมรับผิดชอบการออกแบบหลักสูตร จัดเตรียมเนื้อหาการเรียนรู้ และจัดอบรมพื้นฐานการพัฒนา Web Application ด้วย React.js และ Desktop Application ด้วย WPF ผ่านการอบรมเชิงปฏิบัติการและการสอนออนไลน์",
+            "text-project9-client": "CODE-D 789",
+            "text-project9-date": "July 2020, March 2022",
+            "text-project9-service": "React.js Workshop, WPF Workshop"
+        },
       "text-btn-close": "Close"
     }
   },
-  "page": {
-    "about-section": {
-      "text-first-name": "ทิวัตถ์",
-      "text-last-name": "ปิยศุภกิจ",
-      "text-quotation": "เรียนรู้, ลงมือทำ,",
-      "text-quotation2": "สร้างสรรค์ความเป็นไปได้ใหม่ๆ",
-      "text-subject": "ผมเป็น Software Engineer ที่มีประสบการณ์มากกว่า 5 ปีในการพัฒนา Web Application ที่ทำงานร่วมกันกับพาร์ทเนอร์ธนาคารชั้นนำในประเทศไทย พัฒนาผลิตภัณฑ์ที่มีคุณภาพและขับเคลื่อนความพึงพอใจของลูกค้าในบริการที่หลากหลาย เช่น Marketplace Platform, Queue Management System, Business Management System เป็นต้น ด้วยประสบการณ์ ทักษะและความสามารถที่ผมมี ผมมั่นใจว่าจะช่วยให้บรรลุเป้าหมายและความสำเร็จของทีม"
-    },
-    "experience-section": {
-      "text-title": "Experience",
-      "text-topic": "Software Engineer",
-      "text-work-period": "October 2018 - Present",
-      "text-subject-paragraf1": "Hatari NEXT และ CODE-D 789 เป็นเครือบริษัทที่ผมเริ่มต้นทำงานในสายงานโปรแกรมเมอร์ พวกเขาเชี่ยวชาญด้านธุรกิจดิจิทัลระดับองค์กรมามากกว่า 10 ปี ผมได้มีส่วนร่วมในการทำงานกับพวกเขา ทั้งการพัฒนาซอฟต์แวร์องค์กร แอปพลิเคชันบนมือถือ และเว็บไซต์ ซึ่งมีการบูรณาการอย่างแนบแน่นเข้ากับระบบ core-bank ของสถาบันการเงินไทยที่มีชื่อเสียงระดับโลก",
-      "text-subject-paragraf2": "ผลงานเด่นๆ ที่ผมได้มีส่วนร่วมพัฒนาด้วย อาทิเช่น Website Marketplace สำหรับ App KMA ของธนาคารกรุงศรีอยุธยา,  WPF STEL สำหรับพนักงานเคานฺเตอร์ของธนาคารไทยพาณิชย์, Website Seanheng สำหรับจัดการธุรกิจสำหรับผู้ขายของออนไลน์ซึ่งเป็นผลิตภัณฑ์ของบริษัท เป็นต้น",
-      "text-subject-paragraf3": "จากประสบการณ์การทำงานถึง 5 ปี ที่ได้ทำงานร่วมกับพวกเขา ช่วยเปิดโอกาสในการพัฒนาทักษะและความสามารถด้านโปรแกรมเมอร์ทั้ง Hard Skill และ Soft Skill รวมถึงพิสูจน์ควา่มสามารถของผมผ่านผลงานที่พัฒนาขึ้นมาตลอดมาได้เป็นอย่างดี ซึ่งจะไม่มีวันมาถึงจุดนี้ได้หากขาดทีมและทุกๆ คนในบริษัท ผมรู้สึกขอบคุณพวกเขาจากใจจริง",
-      "text-subject-paragraf4": "การมองหางานใหม่ในครั้งนี้จะเป็นโอกาสให้ผมและคุณได้รู้จักกัน เรียนรู้ซึ่งกันและกัน ผมมั่นใจว่าทักษะและประสบการณ์ของผมจะช่วยคุณแก้ไขปัญหาและพาองค์กรไปสู่เป้าหมายตามที่ตั้งใจไว้ได้ครับ หวังว่าจะได้ร่วมงานกันครับ ขอบคุณ",
-      "text-subject-paragraf5": "ทิวัตถ์ ปิยศุภกิจ"
-    },
-    "portfolio-section": {
-      "text-title": "Portfolio",
-      "text-btn-all": "All",
-      "text-btn-web-apps": "Web Apps",
-      "text-btn-web-backend": "Web Backend",
-      "text-btn-window-apps": "Window Apps",
-      "text-btn-class-library": "Class Library",
-      "text-btn-workshop": "Workshop",
-      "text-project1": "KMA Marketplace",
-      "text-project2": "Krungsri Auto SmartQ",
-      "text-project3": "Ekyc App",
-      "text-project4": "Seanheng Chatbot",
-      "text-project5": "Thai Smart Card Reader Library",
-      "text-project6": "SCB Smart Teller",
-      "text-project7": "Kbol Backend FX Special Rate (SWIFT)",
-      "text-project8": "Giving Forward Api Adapter Library",
-      "text-project9": "Skill Development Workshop"
-    },
-    "skills-section": {
-      "text-title": "Skills",
-      "text-skill-title1": "React JS",
-      "text-skill-title2": "Bootstrap",
-      "text-skill-title3": "jQuery",
-      "text-skill-title4": "ASP.NET",
-      "text-skill-title5": "WPF",
-      "text-skill-title6": "Xamarin",
-      "text-skill-title7": "Flutter",
-      "text-skill-title8": "Java Spring Boot",
-      "text-skill-title9": "SQL Server",
-      "text-skill-title10": "MySQL",
-      "text-skill-title11": "Kibana",
-      "text-skill-title12": "Jenkins",
-      "text-skill-title13": "Microsoft Office",
-      "text-skill-title14": "WordPress",
-      "text-skill-title15": "Photoshop",
-      "text-skill-title16": "Vegas Pro",
-      "text-skill-desc1": "ทักษะการพัฒนา Web App ด้วย Javascript Library (HTML, Javascript, CSS)",
-      "text-skill-desc2": "ทักษะการพัฒนา Web Responsive ด้วย CSS Framework",
-      "text-skill-desc3": "ประยุกต์ใช้การจัดการ Dom และ Event สำหรับการพัฒนา Web App",
-      "text-skill-desc4": "ทักษะการพัฒนา Web Server (Microservice, API) และ Web Backend ด้วย .NET Framework ภาษา C#",
-      "text-skill-desc5": "ทักษะการพัฒนา App บนระบบปฏิบัติการ windows ด้วย .NET Framework ภาษา C#",
-      "text-skill-desc6": "ทักษะการพัฒนา Native App บนระบบปฏิบัติการ iOS, Android, and Windows ด้วย .NET Framework ภาษา C#",
-      "text-skill-desc7": "ทักษะการพัฒนา Native App บนระบบปฏิบัติการ iOS, Android, Website ด้วยภาษา Dart",
-      "text-skill-desc8": "ทักษะการพัฒนา Web Server (Microservice, API) ด้วย Spring Framework ภาษา Java",
-      "text-skill-desc9": "ทักษะการจัดการฐานข้อมูลด้วย Microsoft SQL Server (CRUD, Stored Procedures)",
-      "text-skill-desc10": "ทักษะการจัดการฐานข้อมูลด้วย Microsoft SQL Server (CRUD)",
-      "text-skill-desc11": "ทักษะการใช้งาน Elasticsearch Kibana สำหรับค้นหาและวิเคราะห์ข้อมูล",
-      "text-skill-desc12": "ทักษะการใช้งาน Automation Server CI/CD สำหรับ Build และ Deploy",
-      "text-skill-desc13": "ทักษะการใช้งานโปรแกรมสำนักงาน Word, Excel และ PowerPoint",
-      "text-skill-desc14": "ทักษะการใช้งานระบบ CMS สำหรับการจัดการเนื้อหาบน Website",
-      "text-skill-desc15": "ทักษะการใช้งานโปรแกรม Adobe Photoshop ตกแต่ง, ตัดต่อรูปภาพ เบื้องต้น",
-      "text-skill-desc16": "ทักษะการใช้งานโปรแกรม Vegas Pro ตัดต่อวีดีโอ เบื้องต้น"
-    },
-    "education-section": {
-      "text-title": "Education",
-      "text-date-swu": "June 2010 - March 2014",
-      "text-title-swu": "มหาวิทยาลัยศรีนครินทรวิโรฒ, ประเทศไทย",
-      "text-description-swu": "วิทยาศาสตรบัณฑิต (GPAX 3.32)",
-      "text-date-dpu": "June 2018 - August 2018",
-      "text-title-dpu": "มหาวิทยาลัยธุรกิจบัณฑิตย์, ประเทศไทย",
-      "text-description-dpu": "โครงการ Programmer Bootcamp #1 โดย บริษัท Hatari Wireless และภาควิชาวิศวกรรมคอมพิวเตอร์ มหาวิทยาลัยธุรกิจบัณฑิตย์"
-    },
-    "contact-section": {
-      "text-title": "Contact",
-      "text-sentence": "ผมมีความยินดีกับทุกโอกาสที่เสนอเข้ามา หากต้องการติดต่อผม สามารถแจ้งเข้ามาได้เลย ขอบคุณครับ",
-      "text-name": "Full Name",
-      "input-name-error": "ตัวอักษรภาษาไทยและตัวอักษรภาษาอังกฤษเท่านั้น",
-      "input-name-error2": "โปรดกรอกข้อมูล full name ให้ครบถ้วน",
-      "text-email": "Email",
-      "input-email-error": "รูปแบบอีเมล์ไม่ถูกต้อง",
-      "input-email-error2": "โปรดกรอกข้อมูล email ให้ครบถ้วน",
-      "text-subject": "Subject",
-      "input-subject-error": "โปรดกรอกข้อมูล subject ให้ครบถ้วน",
-      "text-message": "Message",
-      "input-message-error": "โปรดกรอกข้อมูล message ให้ครบถ้วน",
-      "text-sql-injection-error": "มีการใช้ script ไม่สามารถดำเนินการต่อได้",
-      "text-send-data-success": "ส่งข้อมูลสำเร็จ",
-      "text-send-data-fail": "ส่งข้อมูลไม่สำเร็จเพราะ: ",
-      "text-phone": "Phone",
-      "text-btn-send": "SEND"
+    "page": {
+        "about-section": {
+            "text-first-name": "ทิวัตถ์",
+            "text-last-name": "ปิยศุภกิจ",
+            "text-quotation": "เรียนรู้, ลงมือทำ,",
+            "text-quotation2": "สร้างสรรค์ความเป็นไปได้ใหม่ๆ",
+            "text-subject": "ผมเป็นนักพัฒนาซอฟต์แวร์ที่มีประสบการณ์มากกว่า 8 ปี ในการพัฒนา บำรุงรักษา และปรับปรุงระบบซอฟต์แวร์ระดับองค์กร โดยเฉพาะในอุตสาหกรรมธนาคารและบริการทางการเงิน มีประสบการณ์ร่วมงานกับสถาบันการเงินชั้นนำในประเทศไทยผ่านโครงการต่างๆ เช่น ระบบธนาคารสาขา แพลตฟอร์มธนาคารดิจิทัล แพลตฟอร์ม Marketplace และระบบจัดการคิว ด้วยประสบการณ์ด้าน C#, .NET, ASP.NET, WPF และ React ผมมุ่งมั่นที่จะเรียนรู้อย่างต่อเนื่อง แก้ไขปัญหาทางเทคนิค และมีส่วนร่วมในการบรรลุเป้าหมายทางธุรกิจและความสำเร็จของทีม"
+        },
+        "experience-section": {
+            "text-title": "Experience",
+            "text-topic": "Front-End Developer (Hitachi Digital Services | Client: Siam Commercial Bank (SCB))",
+            "text-work-period": "May 2024 - Present",
+            "text-subject-paragraf1": "ผมได้เข้าร่วมงานกับ Hitachi Digital Services ในเดือนพฤษภาคม 2567 ในตำแหน่ง Front-End Developer โดยร่วมงานกับธนาคารไทยพาณิชย์ (SCB) ในโครงการ Smart Teller (Stel) ซึ่งเป็นระบบสำหรับการให้บริการธุรกรรมทางการเงินผ่านสาขาธนาคาร หน้าที่หลักของผมคือการพัฒนา บำรุงรักษา และปรับปรุงระบบซอฟต์แวร์ธนาคารระดับองค์กรด้วย C#, .NET Framework และ WPF เพื่อรองรับการดำเนินงานและความต้องการทางธุรกิจของธนาคาร",
+            "text-subject-paragraf2": "ผลงานสำคัญของผม ได้แก่ การพัฒนาฟังก์ชัน Remote Screen สำหรับการอนุมัติธุรกรรมที่รองรับธุรกรรมมากกว่า 350 ประเภท การพัฒนาระบบอนุมัติธุรกรรมส่วนกลางใน Stel Lite แบบ Real-time และการแก้ไขข้อบกพร่องของระบบและประเด็นจากการทดสอบ Penetration Testing รวม 265 รายการ นอกจากนี้ ผมยังมีส่วนร่วมในการพัฒนาและปรับปรุงฟังก์ชันต่างๆ ของระบบธนาคารในหลาย MVP Release",
+            "text-subject-paragraf3": "ตลอดระยะเวลาการทำงาน ผมได้พัฒนาทักษะด้านการพัฒนาซอฟต์แวร์ระดับองค์กร การเชื่อมต่อระหว่างระบบ การตรวจสอบและแก้ไขข้อผิดพลาด รวมถึงการแก้ไขปัญหาทางเทคนิค การทำงานร่วมกับทีมจากหลายฝ่ายยังช่วยให้ผมมีความรู้ความเข้าใจเกี่ยวกับการดำเนินงานของธนาคาร กระบวนการพัฒนาซอฟต์แวร์ และความสำคัญของการส่งมอบซอฟต์แวร์ที่มีความเสถียรและปลอดภัยเพื่อส่งมอบประสบการณ์ถึงมือลูกค้า"
+        },
+        "experience-section2": {
+            "text-topic": "Software Engineer (Hatari NEXT & CODE-D 789)",
+            "text-work-period": "October 2018 - April 2024",
+            "text-subject-paragraf1": "Hatari NEXT และ CODE-D 789 เป็นบริษัทที่ผมได้เริ่มต้นเส้นทางอาชีพในตำแหน่ง Software Engineer โดยทั้งสองบริษัทมีความเชี่ยวชาญด้านการพัฒนาโซลูชันดิจิทัลระดับองค์กร และมีประสบการณ์ในอุตสาหกรรมมากกว่า 10 ปี ตลอดระยะเวลาที่ทำงาน ผมได้มีส่วนร่วมในการพัฒนาซอฟต์แวร์ระดับองค์กร แอปพลิเคชันบนมือถือ และเว็บแอปพลิเคชันที่เชื่อมต่อกับระบบ Core Banking ของสถาบันการเงินชั้นนำในประเทศไทย",
+            "text-subject-paragraf2": "ตัวอย่างผลงานสำคัญที่ผมได้มีส่วนร่วมในการพัฒนา ได้แก่ KMA Marketplace Platform ของธนาคารกรุงศรีอยุธยา ระบบ STEL ที่พัฒนาด้วย WPF สำหรับการให้บริการลูกค้าผ่านสาขาของธนาคารไทยพาณิชย์ และระบบ Seanheng Business Management สำหรับบริหารจัดการธุรกิจของผู้ค้าออนไลน์",
+            "text-subject-paragraf3": "ตลอดระยะเวลาที่ทำงานกับทั้งสองบริษัท ผมได้พัฒนาทั้งทักษะด้านเทคนิคและทักษะการทำงานร่วมกับผู้อื่น ผ่านประสบการณ์การพัฒนาโปรเจกต์จริง การแก้ไขปัญหา และการทำงานเป็นทีม โอกาสเหล่านี้ช่วยให้ผมได้เพิ่มพูนความรู้ พัฒนาความสามารถ และมีส่วนร่วมในการส่งมอบซอฟต์แวร์ให้สำเร็จตามเป้าหมาย",
+            "text-subject-paragraf4": "ผมรู้สึกขอบคุณสำหรับประสบการณ์อันมีค่า โอกาส และการสนับสนุนที่ได้รับจากเพื่อนร่วมงานทุกคน ความร่วมมือและคำแนะนำของทุกคนมีส่วนสำคัญในการพัฒนาเส้นทางอาชีพ และหล่อหลอมให้ผมเป็นนักพัฒนาซอฟต์แวร์ในวันนี้",
+            "text-subject-paragraf5": "ทิวัตถ์ ปิยศุภกิจ"
+        },
+        "portfolio-section": {
+            "text-title": "Portfolio",
+            "text-btn-all": "All",
+            "text-btn-web-apps": "Web Apps",
+            "text-btn-web-backend": "Web Backend",
+            "text-btn-window-apps": "Window Apps",
+            "text-btn-class-library": "Class Library",
+            "text-btn-workshop": "Workshop",
+            "text-project1": "KMA Marketplace",
+            "text-project2": "Krungsri Auto SmartQ",
+            "text-project3": "Ekyc App",
+            "text-project4": "Seanheng Chatbot",
+            "text-project5": "Thai Smart Card Reader Library",
+            "text-project6": "SCB Smart Teller",
+            "text-project7": "Kbol Backend FX Special Rate (SWIFT)",
+            "text-project8": "Giving Forward Api Adapter Library",
+            "text-project9": "Skill Development Workshop"
+        },
+        "skills-section": {
+            "text-title": "Skills",
+            "text-skill-title1": "React JS",
+            "text-skill-title2": "Bootstrap",
+            "text-skill-title3": "jQuery",
+            "text-skill-title4": "ASP.NET",
+            "text-skill-title5": "WPF",
+            "text-skill-title6": "Xamarin",
+            "text-skill-title7": "Flutter",
+            "text-skill-title8": "Java Spring Boot",
+            "text-skill-title9": "SQL Server",
+            "text-skill-title10": "MySQL",
+            "text-skill-title11": "Kibana",
+            "text-skill-title12": "Jenkins",
+            "text-skill-title13": "Microsoft Office",
+            "text-skill-title14": "WordPress",
+            "text-skill-title15": "Photoshop",
+            "text-skill-title16": "Vegas Pro",
+            "text-skill-title17": "ChatGPT",
+            "text-skill-title18": "Claude",
+            "text-skill-desc1": "ทักษะการพัฒนา Web App ด้วย Javascript Library (HTML, Javascript, CSS)",
+            "text-skill-desc2": "ทักษะการพัฒนา Web Responsive ด้วย CSS Framework",
+            "text-skill-desc3": "ประยุกต์ใช้การจัดการ Dom และ Event สำหรับการพัฒนา Web App",
+            "text-skill-desc4": "ทักษะการพัฒนา Web Server (Microservice, API) และ Web Backend ด้วย .NET Framework ภาษา C#",
+            "text-skill-desc5": "ทักษะการพัฒนา App บนระบบปฏิบัติการ windows ด้วย .NET Framework ภาษา C#",
+            "text-skill-desc6": "ทักษะการพัฒนา Native App บนระบบปฏิบัติการ iOS, Android, and Windows ด้วย .NET Framework ภาษา C#",
+            "text-skill-desc7": "ทักษะการพัฒนา Native App บนระบบปฏิบัติการ iOS, Android, Website ด้วยภาษา Dart",
+            "text-skill-desc8": "ทักษะการพัฒนา Web Server (Microservice, API) ด้วย Spring Framework ภาษา Java",
+            "text-skill-desc9": "ทักษะการจัดการฐานข้อมูลด้วย Microsoft SQL Server (CRUD, Stored Procedures)",
+            "text-skill-desc10": "ทักษะการจัดการฐานข้อมูลด้วย Microsoft SQL Server (CRUD)",
+            "text-skill-desc11": "ทักษะการใช้งาน Elasticsearch Kibana สำหรับค้นหาและวิเคราะห์ข้อมูล",
+            "text-skill-desc12": "ทักษะการใช้งาน Automation Server CI/CD สำหรับ Build และ Deploy",
+            "text-skill-desc13": "ทักษะการใช้งานโปรแกรมสำนักงาน Word, Excel และ PowerPoint",
+            "text-skill-desc14": "ทักษะการใช้งานระบบ CMS สำหรับการจัดการเนื้อหาบน Website",
+            "text-skill-desc15": "ทักษะการใช้งานโปรแกรม Adobe Photoshop ตกแต่ง, ตัดต่อรูปภาพ เบื้องต้น",
+            "text-skill-desc16": "ทักษะการใช้งานโปรแกรม Vegas Pro ตัดต่อวีดีโอ เบื้องต้น",
+            "text-skill-desc17": "ทักษะการใช้ AI สำหรับค้นคว้าข้อมูลทางเทคนิค สร้างโค้ด แก้ไขข้อผิดพลาด และพัฒนาซอฟต์แวร์",
+            "text-skill-desc18": "ทักษะการใช้ AI สำหรับวิเคราะห์โค้ด ปรับปรุงโครงสร้างโค้ด ตรวจสอบโค้ด และจัดทำเอกสารทางเทคนิค"
+        },
+        "education-section": {
+            "text-title": "Education",
+            "text-date-swu": "June 2010 - March 2014",
+            "text-title-swu": "มหาวิทยาลัยศรีนครินทรวิโรฒ, ประเทศไทย",
+            "text-description-swu": "วิทยาศาสตรบัณฑิต (GPAX 3.32)",
+            "text-date-dpu": "June 2018 - August 2018",
+            "text-title-dpu": "มหาวิทยาลัยธุรกิจบัณฑิตย์, ประเทศไทย",
+            "text-description-dpu": "โครงการ Programmer Bootcamp #1 โดย บริษัท Hatari Wireless และภาควิชาวิศวกรรมคอมพิวเตอร์ มหาวิทยาลัยธุรกิจบัณฑิตย์"
+        },
+        "contact-section": {
+            "text-title": "Contact",
+            "text-sentence": "ผมมีความยินดีกับทุกโอกาสที่เสนอเข้ามา หากต้องการติดต่อผม สามารถแจ้งเข้ามาได้เลย ขอบคุณครับ",
+            "text-name": "Full Name",
+            "input-name-error": "ตัวอักษรภาษาไทยและตัวอักษรภาษาอังกฤษเท่านั้น",
+            "input-name-error2": "โปรดกรอกข้อมูล full name ให้ครบถ้วน",
+            "text-email": "Email",
+            "input-email-error": "รูปแบบอีเมล์ไม่ถูกต้อง",
+            "input-email-error2": "โปรดกรอกข้อมูล email ให้ครบถ้วน",
+            "text-subject": "Subject",
+            "input-subject-error": "โปรดกรอกข้อมูล subject ให้ครบถ้วน",
+            "text-message": "Message",
+            "input-message-error": "โปรดกรอกข้อมูล message ให้ครบถ้วน",
+            "text-sql-injection-error": "มีการใช้ script ไม่สามารถดำเนินการต่อได้",
+            "text-send-data-success": "ส่งข้อมูลสำเร็จ",
+            "text-send-data-fail": "ส่งข้อมูลไม่สำเร็จเพราะ: ",
+            "text-phone": "Phone",
+            "text-btn-send": "SEND"
+        }
     }
-  }
 }

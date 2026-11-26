@@ -19,6 +19,8 @@ class Experience_Section extends React.Component {
                                 <div className="col-12">
                                     <div className="mb-5 heading-border-white" />
                                 </div>
+
+                                {/* Hitachi & SCB */}
                                 <div className="col-12">
                                     <div className="text-header-subject-experience-section">
                                         <i className="fa fa-laptop" /> {t('page.experience-section.text-topic')}
@@ -40,14 +42,37 @@ class Experience_Section extends React.Component {
                                         {t('page.experience-section.text-subject-paragraf3')}
                                     </div>
                                 </div>
+
+                                {/* Hatari & Code-D789 */}
+                                <div className="col-12">
+                                    <div className="text-header-subject-experience-section2">
+                                        <i className="fa fa-laptop" /> {t('page.experience-section2.text-topic')}
+                                    </div>
+                                    <div className="text-header-sub-subject-experience-section">{t('page.experience-section2.text-work-period')}</div>
+                                </div>
                                 <div className="col-12">
                                     <div className="text-subject-experience-section">
-                                        {t('page.experience-section.text-subject-paragraf4')}
+                                        {t('page.experience-section2.text-subject-paragraf1')}
+                                    </div>
+                                </div>
+                                <div className="col-12">
+                                    <div className="text-subject-experience-section">
+                                        {t('page.experience-section2.text-subject-paragraf2')}
+                                    </div>
+                                </div>
+                                <div className="col-12">
+                                    <div className="text-subject-experience-section">
+                                        {t('page.experience-section2.text-subject-paragraf3')}
+                                    </div>
+                                </div>
+                                <div className="col-12">
+                                    <div className="text-subject-experience-section">
+                                        {t('page.experience-section2.text-subject-paragraf4')}
                                     </div>
                                 </div>
                                 <div className="col-12">
                                     <div className="text-subject-experience-section" style={{ textAlign: 'end' }}>
-                                        {t('page.experience-section.text-subject-paragraf5')}
+                                        {t('page.experience-section2.text-subject-paragraf5')}
                                     </div>
                                 </div>
                             </div>
